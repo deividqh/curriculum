@@ -27,7 +27,6 @@
                 <div class="collapse navbar-collapse" id="mainNav">
                     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
                         <li class="nav-item"><a class="nav-link active" href="index.html" data-i18n="navHome">Inicio</a></li>
-                        <li class="nav-item"><a class="nav-link" href="proyectos.html" data-i18n="navProjects">Proyectos</a></li>
                         <li class="nav-item"><a class="nav-link" href="titulos.html" data-i18n="navCertificates">Títulos</a></li>
                         <li class="nav-item language-switcher" aria-label="Selector de idioma">
                             <button class="language-button active" type="button" data-language="es" aria-pressed="true">ES</button>
@@ -119,19 +118,57 @@
             </div>
         </section>
 
-        <section class="content-section projects-preview">
+        <section class="content-section projects-preview" id="proyectos">
             <div class="container">
-                <div class="row align-items-end g-4">
-                    <div class="col-lg-8">
-                        <p class="section-index">04 / <span data-i18n="projectsLabel">Proyectos</span></p>
-                        <h2 data-i18n="projectsTitle">Proyectos personales y web</h2>
-                    </div>
-                    <div class="col-lg-4 text-lg-end">
-                        <a href="proyectos.html" class="button-link" data-i18n="viewProjects">Explorar proyectos</a>
-                    </div>
+                <div class="section-heading">
+                    <p class="section-index">04 / <span data-i18n="projectsLabel">Proyectos</span></p>
+                    <h2 data-i18n="projectsTitle">Proyectos personales y web</h2>
                 </div>
-                <div class="project-name-row" aria-label="Proyectos incluidos">
-                    <span>Mésala</span><span>XindeX</span><span>MyTkinter</span><span>Cajas</span>
+                <div class="project-list">
+                    <article class="project-row">
+                        <span class="project-number">01</span>
+                        <span class="project-heading">
+                            <a class="project-title" href="https://deividqh.github.io/mesala/cliente_web/mesala.html" target="_blank" rel="noopener">Mésala</a>
+                            <span class="stack-tags" aria-label="Tecnologías utilizadas"><span class="stack-tag stack-tag--markup">HTML</span><span class="stack-tag stack-tag--style">CSS</span><span class="stack-tag stack-tag--language">JavaScript</span><span class="stack-tag stack-tag--frontend">Bootstrap</span><span class="stack-tag stack-tag--runtime">Node.js</span></span>
+                        </span>
+                        <span class="project-content">
+                            <span class="project-description" data-i18n="mesalaDetail">Frontend para construir visualmente el plano de un salón mediante elementos arrastrables, una zona de eliminación y un panel lateral de configuración.</span>
+                            <span class="project-links"><a href="proyectos/mesala.html" data-i18n="viewDetails">Ver ficha</a><a href="https://github.com/deividqh/mesala" target="_blank" rel="noopener">GitHub</a></span>
+                        </span>
+                    </article>
+                    <article class="project-row">
+                        <span class="project-number">02</span>
+                        <span class="project-heading">
+                            <a class="project-title" href="proyectos/xindex.html#ejecucion">XindeX Franky</a>
+                            <span class="stack-tags" aria-label="Tecnologías utilizadas"><span class="stack-tag stack-tag--language">Python</span><span class="stack-tag stack-tag--tool">Colorama</span><span class="stack-tag stack-tag--tool">pyfiglet</span><span class="stack-tag stack-tag--terminal">CLI</span></span>
+                        </span>
+                        <span class="project-content">
+                            <span class="project-description" data-i18n="xindexDetail">Motor de menús jerárquicos para terminal. Permite asociar funciones de Python a opciones, crear submenús, aplicar filtros y ejecutar tareas en procesos independientes.</span>
+                            <span class="project-links"><a href="proyectos/xindex.html" data-i18n="viewDetails">Ver ficha</a><a href="https://github.com/deividqh/xindex_franky" target="_blank" rel="noopener">GitHub</a></span>
+                        </span>
+                    </article>
+                    <article class="project-row">
+                        <span class="project-number">03</span>
+                        <span class="project-heading">
+                            <a class="project-title" href="proyectos/mytkinter.html#ejecucion">UI_TK</a>
+                            <span class="stack-tags" aria-label="Tecnologías utilizadas"><span class="stack-tag stack-tag--language">Python</span><span class="stack-tag stack-tag--frontend">Tkinter</span><span class="stack-tag stack-tag--tool">NumPy</span><span class="stack-tag stack-tag--tool">pandas</span><span class="stack-tag stack-tag--tool">Matplotlib</span></span>
+                        </span>
+                        <span class="project-content">
+                            <span class="project-description" data-i18n="mytkinterDetail">Conjunto de herramientas para crear interfaces de escritorio con Tkinter a partir de un diccionario de pestañas y una matriz de widgets.</span>
+                            <span class="project-links"><a href="proyectos/mytkinter.html" data-i18n="viewDetails">Ver ficha</a><a href="https://github.com/deividqh/ui_tk" target="_blank" rel="noopener">GitHub</a></span>
+                        </span>
+                    </article>
+                    <article class="project-row">
+                        <span class="project-number">04</span>
+                        <span class="project-heading">
+                            <a class="project-title" href="proyectos/cajas.html#ejecucion">Cajas</a>
+                            <span class="stack-tags" aria-label="Tecnologías utilizadas"><span class="stack-tag stack-tag--language">Python</span><span class="stack-tag stack-tag--terminal">CLI</span></span>
+                        </span>
+                        <span class="project-content">
+                            <span class="project-description" data-i18n="cajasDetail">Motor en Python que indexa estructuras anidadas, localiza elementos mediante claves únicas y permite consultar o actualizar sus valores desde un menú de terminal.</span>
+                            <span class="project-links"><a href="proyectos/cajas.html" data-i18n="viewDetails">Ver ficha</a><a href="https://github.com/deividqh/Cajas" target="_blank" rel="noopener">GitHub</a></span>
+                        </span>
+                    </article>
                 </div>
             </div>
         </section>
