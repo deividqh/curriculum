@@ -1,0 +1,13 @@
+{
+    "packages": [
+        "colorama",
+        "pyfiglet"
+    ],
+    "files": {
+        "https://raw.githubusercontent.com/deividqh/xindex_franky/main/funciones_over_main.py": "./funciones_over_main.py",
+        "https://raw.githubusercontent.com/deividqh/xindex_franky/main/XindeX/__init__.py": "./XindeX/__init__.py",
+        "https://raw.githubusercontent.com/deividqh/xindex_franky/main/XindeX/classXindeX.py": "./XindeX/classXindeX.py",
+        "https://raw.githubusercontent.com/deividqh/xindex_franky/main/XindeX/Franky.py": "./XindeX/Franky.py",
+        "https://raw.githubusercontent.com/deividqh/xindex_franky/main/XindeX/Sdata.py": "./XindeX/Sdata.py"
+    }
+}

@@ -109,6 +109,29 @@ h1, h2, h3 { font-weight: 600; line-height: 1.1; letter-spacing: -0.045em; }
 .stack-tag--pending { color: #565b5b; background: transparent; border-color: #aeb3b3; font-weight: 400; }
 .project-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
 .project-links a { color: var(--accent); font-size: .82rem; text-underline-offset: .25rem; }
+.project-extra { grid-column: 2 / -1; margin-top: .75rem; }
+.project-extra h3 { margin-bottom: .75rem; font-size: 1rem; }
+.project-extra p { max-width: 760px; margin-bottom: 0; color: var(--muted); font-size: .88rem; }
+.project-instructions { padding: 1.25rem; border: 1px solid var(--line); background: rgba(255, 255, 255, .55); }
+.project-instructions .terminal-block { margin-bottom: 0; }
+.project-console { overflow: hidden; border: 1px solid #354044; background: #1d2528; }
+.project-panel-heading { padding: 1rem 1.25rem; border-bottom: 1px solid #354044; }
+.project-panel-heading h3 { color: #f4f5f5; }
+.project-panel-heading p { color: #bac2c4; }
+.project-console py-terminal { display: block; min-height: 360px; }
+.project-console .xterm { padding: 1rem; }
+
+.console-page { min-height: 100vh; background: var(--paper); }
+.console-shell { width: min(1100px, calc(100% - 2rem)); margin: 0 auto; padding: clamp(2rem, 6vw, 5rem) 0; }
+.console-project-heading { margin-bottom: 2rem; }
+.console-project-heading h1 { margin: 0; font-size: clamp(2.4rem, 8vw, 6rem); letter-spacing: -.06em; }
+.console-project-heading .stack-tags { margin-top: 1rem; }
+.console-page .project-console py-terminal { min-height: 420px; }
+.console-local-notice { padding: 1.5rem; color: #f4f5f5; }
+.console-local-notice strong { display: block; margin-bottom: .75rem; }
+.console-local-notice p { margin-bottom: 1rem; color: #bac2c4; }
+.console-local-notice code { color: inherit; }
+.console-local-notice pre { margin: 0; padding: 1rem; border-left: 4px solid var(--accent); background: #121719; }
 
 .subsection-title { margin-bottom: 1.5rem; font-size: 1.25rem; letter-spacing: -.02em; }
 .mt-section { margin-top: 5rem; }
@@ -150,6 +173,7 @@ h1, h2, h3 { font-weight: 600; line-height: 1.1; letter-spacing: -0.045em; }
     .project-row { grid-template-columns: 48px 1fr; }
     .project-heading { grid-column: 2; }
     .project-content { grid-column: 2; }
+    .project-extra { grid-column: 2; }
     .certificate-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 767.98px) {
@@ -166,6 +190,7 @@ h1, h2, h3 { font-weight: 600; line-height: 1.1; letter-spacing: -0.045em; }
     .project-row { grid-template-columns: 1fr; gap: .5rem; }
     .project-heading { grid-column: 1; }
     .project-content { grid-column: 1; }
+    .project-extra { grid-column: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
