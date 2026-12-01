@@ -127,11 +127,23 @@ h1, h2, h3 { font-weight: 600; line-height: 1.1; letter-spacing: -0.045em; }
 .console-project-heading h1 { margin: 0; font-size: clamp(2.4rem, 8vw, 6rem); letter-spacing: -.06em; }
 .console-project-heading .stack-tags { margin-top: 1rem; }
 .console-page .project-console py-terminal { min-height: 420px; }
+.console-status { display: flex; min-height: 180px; padding: 1.5rem; gap: 1rem; align-items: flex-start; color: #f4f5f5; }
+.console-status[hidden] { display: none; }
+.console-status strong { display: block; margin-bottom: .5rem; }
+.console-status p { max-width: 620px; margin: 0; color: #bac2c4; font-size: .88rem; }
+.console-status__indicator { width: .8rem; height: .8rem; margin-top: .3rem; flex: 0 0 auto; border-radius: 50%; background: var(--accent); animation: console-pulse 1.2s ease-in-out infinite; }
+.console-status[data-state="error"] { border-left: 4px solid #d96868; }
+.console-status[data-state="error"] .console-status__indicator { background: #d96868; animation: none; }
 .console-local-notice { padding: 1.5rem; color: #f4f5f5; }
 .console-local-notice strong { display: block; margin-bottom: .75rem; }
 .console-local-notice p { margin-bottom: 1rem; color: #bac2c4; }
 .console-local-notice code { color: inherit; }
 .console-local-notice pre { margin: 0; padding: 1rem; border-left: 4px solid var(--accent); background: #121719; }
+
+@keyframes console-pulse {
+    0%, 100% { opacity: .35; transform: scale(.8); }
+    50% { opacity: 1; transform: scale(1); }
+}
 
 .subsection-title { margin-bottom: 1.5rem; font-size: 1.25rem; letter-spacing: -.02em; }
 .mt-section { margin-top: 5rem; }
