@@ -37,10 +37,7 @@ const translations = {
         xindexRunCopy: "Requiere Python 3.12 o superior. Los ejemplos actuales están orientados principalmente a Windows.",
         mytkinterRunCopy: "Aplicación de escritorio para Windows. Necesita Python 3.13 con Tkinter; no se ejecuta dentro del navegador.",
         interactiveConsole: "Consola interactiva",
-        interactiveConsoleCopy: "Escribe una opción cuando el programa la solicite. La primera carga puede tardar mientras se prepara Python.",
-        localExecution: "Clonar y ejecutar en local",
-        uiTkTools: "Necesitas Git y Python 3.13 con Tkinter. Instálalos antes de continuar si todavía no están disponibles en tu ordenador.",
-        cajasTools: "Necesitas Git y Python 3.12 o superior. Instálalos antes de continuar si todavía no están disponibles en tu ordenador."
+        interactiveConsoleCopy: "Escribe una opción cuando el programa la solicite. La primera carga puede tardar mientras se prepara Python."
     },
     en: {
         skip: "Skip to content", navHome: "Home", navProjects: "Projects", navCertificates: "Certificates",
@@ -79,10 +76,7 @@ const translations = {
         xindexRunCopy: "Requires Python 3.12 or newer. The current examples primarily target Windows.",
         mytkinterRunCopy: "Windows desktop application. It requires Python 3.13 with Tkinter and cannot run inside the browser.",
         interactiveConsole: "Interactive console",
-        interactiveConsoleCopy: "Enter an option when prompted. The first load may take a moment while Python is prepared.",
-        localExecution: "Clone and run locally",
-        uiTkTools: "You need Git and Python 3.13 with Tkinter. Install them before continuing if they are not already available on your computer.",
-        cajasTools: "You need Git and Python 3.12 or newer. Install them before continuing if they are not already available on your computer."
+        interactiveConsoleCopy: "Enter an option when prompted. The first load may take a moment while Python is prepared."
     }
 };
 
