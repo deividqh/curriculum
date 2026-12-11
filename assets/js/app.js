@@ -1,8 +1,8 @@
 // Textos comunes y específicos de cada vista.
 const translations = {
     es: {
-        skip: "Saltar al contenido", navHome: "Inicio", navProjects: "Proyectos", navCertificates: "Títulos",
-        footerText: "Currículum web · Frontend puro", heroEyebrow: "Trayectoria profesional orientada a informática",
+        skip: "Saltar al contenido", navHome: "Inicio", navProjects: "Proyectos", navCertificates: "Titulación", navPrint: "En papel",
+        footerText: "Currículum web", heroEyebrow: "Trayectoria profesional orientada a informática",
         heroSummary: "Técnico Superior en Administración de Sistemas Informáticos con experiencia en aplicaciones de gestión, bases de datos, programación bancaria y docencia.",
         heroCard: "Desarrollo de software · Automatización de tareas · Organización de datos", viewProfile: "Ver perfil",
         profileLabel: "Perfil", profileTitle: "Desarrollo técnico y atención directa",
@@ -36,6 +36,8 @@ const translations = {
         frankyDetail: "Aplicación web de terminal que ejecuta acciones Python desde el navegador mediante PyScript y el motor de menús XindeX.",
         projectDemo: "Aplicación interactiva", projectDocumentation: "Documentación del proyecto", readmeLoading: "Cargando README…",
         readmeError: "No se pudo cargar el README. Puedes consultarlo directamente en GitHub.", openFullApp: "Abrir aplicación completa",
+        paperTitle: "Currículum en papel", paperCopy: "Versión en PDF preparada para consultar, imprimir o descargar.", downloadCv: "Descargar currículum",
+        pdfFallback: "Tu navegador no puede mostrar el PDF. Puedes descargarlo con el botón superior.",
         cajasRunCopy: "Requiere Python 3.12 o superior y no necesita paquetes externos.",
         xindexRunCopy: "Requiere Python 3.12 o superior. Los ejemplos actuales están orientados principalmente a Windows.",
         mytkinterRunCopy: "Aplicación de escritorio para Windows. Necesita Python 3.13 con Tkinter; no se ejecuta dentro del navegador.",
@@ -43,8 +45,8 @@ const translations = {
         interactiveConsoleCopy: "Escribe una opción cuando el programa la solicite. La primera carga puede tardar mientras se prepara Python."
     },
     en: {
-        skip: "Skip to content", navHome: "Home", navProjects: "Projects", navCertificates: "Certificates",
-        footerText: "Web résumé · Pure frontend", heroEyebrow: "Professional career focused on IT",
+        skip: "Skip to content", navHome: "Home", navProjects: "Projects", navCertificates: "Qualifications", navPrint: "Print version",
+        footerText: "Web résumé", heroEyebrow: "Professional career focused on IT",
         heroSummary: "Higher Technician in Computer Systems Administration with experience in management applications, databases, banking software and teaching.",
         heroCard: "Software development · Task automation · Data organisation", viewProfile: "View profile",
         profileLabel: "Profile", profileTitle: "Technical development and direct support",
@@ -78,6 +80,8 @@ const translations = {
         frankyDetail: "Web terminal application that runs Python actions in the browser through PyScript and the XindeX menu engine.",
         projectDemo: "Interactive application", projectDocumentation: "Project documentation", readmeLoading: "Loading README…",
         readmeError: "The README could not be loaded. You can view it directly on GitHub.", openFullApp: "Open full application",
+        paperTitle: "Printable résumé", paperCopy: "PDF version ready to view, print or download.", downloadCv: "Download résumé",
+        pdfFallback: "Your browser cannot display the PDF. You can download it using the button above.",
         cajasRunCopy: "Requires Python 3.12 or newer and no third-party packages.",
         xindexRunCopy: "Requires Python 3.12 or newer. The current examples primarily target Windows.",
         mytkinterRunCopy: "Windows desktop application. It requires Python 3.13 with Tkinter and cannot run inside the browser.",
