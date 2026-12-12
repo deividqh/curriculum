@@ -2,6 +2,7 @@
 const translations = {
     es: {
         skip: "Saltar al contenido", navHome: "Inicio", navProjects: "Proyectos", navCertificates: "Titulación", navPrint: "En papel",
+        technologiesUsed: "Tecnologías utilizadas", competencies: "Competencias",
         footerText: "Currículum web", heroEyebrow: "Trayectoria profesional orientada a informática",
         heroSummary: "Técnico Superior en Administración de Sistemas Informáticos con experiencia en aplicaciones de gestión, bases de datos, programación bancaria y docencia.",
         heroCard: "Primero fui un niño creativo. Luego, programador. Más tarde fundé una empresa de artesanía. Ahora vuelvo a ser programador y creativo. La energía se transforma!", viewProfile: "Ver perfil",
@@ -12,11 +13,13 @@ const translations = {
         gaiaCopy: "Profesor de informática y desarrollador de una aplicación de aula en Visual Basic 6.0 para asistencia, inventario, eventos, informes y seguimiento del alumnado.",
         localInitiativesCopy: "Migración de datos desde Excel a Access y desarrollo de una aplicación de escritorio en Visual Basic 6.0 para gestionar información y obtener estadísticas e informes de los CAVI de Murcia.",
         since2012: "Desde 2012", forjaCopy: "Fundador y responsable de negocio. Desarrollo de una herramienta de gestión en Excel y VBA, creación de la web en WordPress, contenidos digitales, atención a clientes, logística y dirección de equipos pequeños.",
-        skillsLabel: "Capacidades", skillsTitle: "De los datos a la herramienta", skillData: "Organización de datos",
-        skillDataCopy: "Diseño de bases de datos, migraciones de Excel a Access, formularios, operaciones CRUD, informes y cuadros de mando.",
-        skillUser: "Atención al usuario", skillUserCopy: "Comprensión de solicitudes, explicación de herramientas y acompañamiento durante su aprendizaje y uso.",
-        skillDev: "Desarrollo", skillDevCopy: "Soluciones de gestión, automatización y proyectos personales con tecnologías de escritorio, Python y web.",
-        skillTeam: "Coordinación", skillTeamCopy: "Organización del trabajo, toma de decisiones y dirección de equipos de tres o cuatro personas.",
+        skillsLabel: "Capacidades", skillsTitle: "Datos, gestión y desarrollo", skillData: "Bases y procesos",
+        skillDataCopy: "Diseño de bases de datos, formularios, operaciones CRUD, informes y KPIs.",
+        skillUser: "Atención y formación", skillUserCopy: "Interpretación de consultas, comunicación accesible y orientación al cliente.",
+        skillDev: "Desarrollo de soluciones", skillDevCopy: "Creación de herramientas para organizar procesos, automatizar tareas y desarrollar proyectos con Python, escritorio y web.",
+        skillTeam: "Coordinación", skillTeamCopy: "Distribución de tareas, decisiones operativas y gestión de equipos de tres o cuatro integrantes.",
+        skillTagClients: "Clientes", skillTagCommunication: "Comunicación", skillTagTeaching: "Docencia",
+        skillTagOrganisation: "Organización", skillTagDecisions: "Decisiones", skillTagTeams: "Equipos",
         projectsLabel: "Proyectos", projectsTitle: "Desarrollo Propio", viewProjects: "Explorar proyectos",
         projectPageTitle: "Proyectos", projectPageCopy: "Una selección de desarrollos personales basada en la documentación actual de sus repositorios.",
         mesalaShort: "Interfaz web para construir y configurar visualmente el plano de un salón.",
@@ -46,6 +49,7 @@ const translations = {
     },
     en: {
         skip: "Skip to content", navHome: "Home", navProjects: "Projects", navCertificates: "Qualifications", navPrint: "Print version",
+        technologiesUsed: "Technologies used", competencies: "Skills",
         footerText: "Web résumé", heroEyebrow: "Professional career focused on IT",
         heroSummary: "Higher Technician in Computer Systems Administration with experience in management applications, databases, banking software and teaching.",
         heroCard: "First I was a creative child. Then, a programmer. Later, I founded a craft business. Now I am a programmer and creative person again. Energy transforms!", viewProfile: "View profile",
@@ -56,11 +60,13 @@ const translations = {
         gaiaCopy: "IT teacher and developer of a Visual Basic 6.0 classroom application for attendance, inventory, events, reports and individual student tracking.",
         localInitiativesCopy: "Data migration from Excel to Access and development of a Visual Basic 6.0 desktop application to manage information and produce statistics and reports for the CAVI centres in Murcia.",
         since2012: "Since 2012", forjaCopy: "Founder and business manager. Development of an Excel and VBA management tool, creation of the WordPress website, digital content, customer service, logistics and small-team management.",
-        skillsLabel: "Skills", skillsTitle: "From data to tools", skillData: "Data organisation",
-        skillDataCopy: "Database design, Excel-to-Access migrations, forms, CRUD operations, reports and dashboards.",
-        skillUser: "User support", skillUserCopy: "Understanding requests, explaining tools and assisting people while learning and using them.",
-        skillDev: "Development", skillDevCopy: "Management solutions, automation and personal projects using desktop, Python and web technologies.",
-        skillTeam: "Coordination", skillTeamCopy: "Work organisation, decision-making and management of teams of three or four people.",
+        skillsLabel: "Skills", skillsTitle: "Data, Management and Development", skillData: "Databases and Processes",
+        skillDataCopy: "Database design, forms, CRUD operations, reports and KPIs.",
+        skillUser: "Support and Training", skillUserCopy: "Interpreting enquiries, accessible communication and a customer-focused approach.",
+        skillDev: "Solution Development", skillDevCopy: "Creating tools to organise processes, automate tasks and develop projects with Python, desktop and web technologies.",
+        skillTeam: "Coordination", skillTeamCopy: "Task allocation, operational decision-making and management of teams of three or four people.",
+        skillTagClients: "Customers", skillTagCommunication: "Communication", skillTagTeaching: "Teaching",
+        skillTagOrganisation: "Organisation", skillTagDecisions: "Decisions", skillTagTeams: "Teams",
         projectsLabel: "Projects", projectsTitle: "Independent Development", viewProjects: "Explore projects",
         projectPageTitle: "Projects", projectPageCopy: "A selection of personal developments based on the current documentation in their repositories.",
         mesalaShort: "Web interface for visually building and configuring a room layout.",
@@ -97,6 +103,10 @@ function setLanguage(language) {
     document.querySelectorAll("[data-i18n]").forEach((element) => {
         const key = element.dataset.i18n;
         if (translations[selected][key]) element.textContent = translations[selected][key];
+    });
+    document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+        const key = element.dataset.i18nAriaLabel;
+        if (translations[selected][key]) element.setAttribute("aria-label", translations[selected][key]);
     });
     document.querySelectorAll("[data-language]").forEach((button) => {
         const isActive = button.dataset.language === selected;
