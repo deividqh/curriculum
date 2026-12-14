@@ -1,8 +1,14 @@
 // Textos comunes y específicos de cada vista.
 const translations = {
     es: {
+        homeTitle: "David Quesada Heredia | Currículum", homeDescription: "Currículum web de David Quesada Heredia.",
+        certificatesTitle: "Títulos | David Quesada Heredia", certificatesDescription: "Títulos y formación de David Quesada Heredia.",
+        paperPageTitle: "Currículum en papel | David Quesada Heredia", paperDescription: "Currículum en PDF de David Quesada Heredia.",
+        mytkinterTitle: "UI_TK | David Quesada Heredia", mytkinterDescription: "Documentación del proyecto UI_TK de David Quesada Heredia.",
         skip: "Saltar al contenido", navHome: "Inicio", navProjects: "Proyectos", navCertificates: "Titulación", navPrint: "En papel",
-        technologiesUsed: "Tecnologías utilizadas", competencies: "Competencias",
+        mainNavigation: "Navegación principal", homeLink: "Inicio de David Quesada Heredia", openNavigation: "Abrir navegación",
+        languageSelector: "Selector de idioma", switchToSpanish: "Cambiar a español", switchToEnglish: "Cambiar a inglés",
+        technicalSummary: "Resumen técnico", technologiesUsed: "Tecnologías utilizadas", competencies: "Competencias",
         footerText: "Currículum web", heroEyebrow: "Trayectoria profesional orientada a informática",
         heroSummary: "Técnico Superior en Administración de Sistemas Informáticos con experiencia en aplicaciones de gestión, bases de datos, programación bancaria y docencia.",
         heroCard: "Primero fui un niño creativo. Luego, programador. Más tarde fundé una empresa de artesanía. Ahora vuelvo a ser programador y creativo. La energía se transforma!", viewProfile: "Ver perfil",
@@ -31,12 +37,17 @@ const translations = {
         mesalaNoDeploy: "El repositorio no declara un despliegue público activo. El enlace abre el archivo principal de la aplicación en GitHub.",
         certificatePageTitle: "Títulos y formación", certificatePageCopy: "Documentación académica y formación complementaria disponible en el archivo del proyecto.",
         mainDegree: "Titulación principal", degreeName: "Técnico Superior en Administración de Sistemas Informáticos", additionalTraining: "Formación complementaria acreditada",
+        aiSpecialist: "Especialista en Inteligencia Artificial", businessAi: "Inteligencia Artificial Aplicada a la Empresa",
+        pythonData: "Desarrollo y Visualización de Datos con Python", pythonProgramming: "Programación en Python",
+        webDevelopment: "Creación, Programación y Diseño de Páginas Web", functionalAnalyst: "Analista Funcional",
+        internetApps: "Programador de Aplicaciones Internet/Intranet/Extranet", internetServers: "Administrador de Servidores Internet/Intranet/Extranet",
+        relationalDatabases: "Programador de Bases de Datos Relacionales",
         backProjects: "Volver a proyectos", availableInfo: "Información disponible", pendingInfo: "Información pendiente",
-        mesalaDetail: "Frontend para construir visualmente el plano de un salón mediante elementos arrastrables, una zona de eliminación y un panel lateral de configuración.",
-        xindexDetail: "Motor de menús jerárquicos para terminal. Permite asociar funciones de Python a opciones, crear submenús, aplicar filtros y ejecutar tareas en procesos independientes.",
-        mytkinterDetail: "Conjunto de herramientas para crear interfaces de escritorio con Tkinter a partir de un diccionario de pestañas y una matriz de widgets.",
+        mesalaDetail: "Frontend Drag and Drop de mesas, sillas y ornamentos sobre el plano de un salón. Control de mensajes y alergias. La versión Node.js está en desarrollo avanzado.",
+        xindexDetail: "XindeX organiza menús jerárquicos y funciones Python en la terminal. Usa la clase Franky para mostrar el índice, mientras el motor gestiona filtros, búsquedas, submenús y procesos independientes.",
+        mytkinterDetail: "Conjunto de clases para crear interfaces de escritorio con Tkinter a partir del dibujo de una matriz de widgets.",
         cajasDetail: "Motor en Python que indexa estructuras anidadas, localiza elementos mediante claves únicas y permite consultar o actualizar sus valores desde un menú de terminal.",
-        frankyDetail: "Aplicación web de terminal que ejecuta acciones Python desde el navegador mediante PyScript y el motor de menús XindeX.",
+        frankyDetail: "Clase Python para crear tablas de terminal  y después poder insertar, consultar y mostrar datos en la terminal con diferentes formatos y estilos  de impresión configurables.",
         projectDemo: "Aplicación interactiva", projectDocumentation: "Documentación del proyecto", readmeLoading: "Cargando README…",
         readmeError: "No se pudo cargar el README. Puedes consultarlo directamente en GitHub.", openFullApp: "Abrir aplicación completa",
         paperTitle: "Currículum en papel", paperCopy: "Versión en PDF preparada para consultar, imprimir o descargar.", downloadCv: "Descargar currículum",
@@ -48,8 +59,14 @@ const translations = {
         interactiveConsoleCopy: "Escribe una opción cuando el programa la solicite. La primera carga puede tardar mientras se prepara Python."
     },
     en: {
+        homeTitle: "David Quesada Heredia | Résumé", homeDescription: "Online résumé of David Quesada Heredia.",
+        certificatesTitle: "Qualifications | David Quesada Heredia", certificatesDescription: "Qualifications and training completed by David Quesada Heredia.",
+        paperPageTitle: "Printable résumé | David Quesada Heredia", paperDescription: "PDF résumé of David Quesada Heredia.",
+        mytkinterTitle: "UI_TK | David Quesada Heredia", mytkinterDescription: "Documentation for David Quesada Heredia's UI_TK project.",
         skip: "Skip to content", navHome: "Home", navProjects: "Projects", navCertificates: "Qualifications", navPrint: "Print version",
-        technologiesUsed: "Technologies used", competencies: "Skills",
+        mainNavigation: "Main navigation", homeLink: "David Quesada Heredia home", openNavigation: "Open navigation",
+        languageSelector: "Language selector", switchToSpanish: "Switch to Spanish", switchToEnglish: "Switch to English",
+        technicalSummary: "Technical summary", technologiesUsed: "Technologies used", competencies: "Skills",
         footerText: "Web résumé", heroEyebrow: "Professional career focused on IT",
         heroSummary: "Higher Technician in Computer Systems Administration with experience in management applications, databases, banking software and teaching.",
         heroCard: "First I was a creative child. Then, a programmer. Later, I founded a craft business. Now I am a programmer and creative person again. Energy transforms!", viewProfile: "View profile",
@@ -78,12 +95,17 @@ const translations = {
         mesalaNoDeploy: "The repository does not declare an active public deployment. The link opens the application's main file on GitHub.",
         certificatePageTitle: "Certificates and training", certificatePageCopy: "Academic documentation and supplementary training available in the project archive.",
         mainDegree: "Main qualification", degreeName: "Higher Technician in Computer Systems Administration", additionalTraining: "Accredited supplementary training",
+        aiSpecialist: "Artificial Intelligence Specialist", businessAi: "Artificial Intelligence Applied to Business",
+        pythonData: "Data Development and Visualisation with Python", pythonProgramming: "Python Programming",
+        webDevelopment: "Website Creation, Programming and Design", functionalAnalyst: "Functional Analyst",
+        internetApps: "Internet/Intranet/Extranet Application Developer", internetServers: "Internet/Intranet/Extranet Server Administrator",
+        relationalDatabases: "Relational Database Developer",
         backProjects: "Back to projects", availableInfo: "Available information", pendingInfo: "Information pending",
-        mesalaDetail: "Frontend for visually building a room layout with draggable items, a deletion area and a side configuration panel.",
-        xindexDetail: "Hierarchical terminal menu engine. It associates Python functions with options, creates submenus, applies filters and runs tasks in separate processes.",
-        mytkinterDetail: "A toolkit for building Tkinter desktop interfaces from a tab dictionary and a widget matrix.",
+        mesalaDetail: "Drag-and-drop frontend for placing tables, chairs and decorations on a room layout. It includes message and allergy management. The Node.js version is at an advanced stage of development.",
+        xindexDetail: "XindeX organises hierarchical menus and Python functions in the terminal. It uses the Franky class to display the index, while the engine handles filters, searches, submenus and independent processes.",
+        mytkinterDetail: "A set of classes for creating Tkinter desktop interfaces from a drawn widget matrix.",
         cajasDetail: "Python engine that indexes nested structures, locates elements by unique keys and lets users read or update their values from a terminal menu.",
-        frankyDetail: "Web terminal application that runs Python actions in the browser through PyScript and the XindeX menu engine.",
+        frankyDetail: "Python class for creating terminal tables, allowing you to insert, query, and display data in the console with customizable print formats and styles.",
         projectDemo: "Interactive application", projectDocumentation: "Project documentation", readmeLoading: "Loading README…",
         readmeError: "The README could not be loaded. You can view it directly on GitHub.", openFullApp: "Open full application",
         paperTitle: "Printable résumé", paperCopy: "PDF version ready to view, print or download.", downloadCv: "Download résumé",
@@ -96,28 +118,59 @@ const translations = {
     }
 };
 
+// Comprueba si una traducción existe antes de aplicarla.
+function getTranslation(language, key) {
+    return Object.hasOwn(translations[language], key) ? translations[language][key] : null;
+}
+
+// Guarda el idioma sin bloquear la web si el navegador restringe el almacenamiento.
+function saveLanguage(language) {
+    try {
+        localStorage.setItem("curriculum-language", language);
+    } catch (error) {
+        console.warn("No se pudo guardar el idioma:", error);
+    }
+}
+
+// Recupera el idioma guardado o utiliza español como opción inicial.
+function getSavedLanguage() {
+    try {
+        return localStorage.getItem("curriculum-language") || "es";
+    } catch (error) {
+        console.warn("No se pudo recuperar el idioma:", error);
+        return "es";
+    }
+}
+
 // Aplica el idioma y conserva la elección durante la navegación.
 function setLanguage(language) {
     const selected = translations[language] ? language : "es";
     document.documentElement.lang = selected;
     document.querySelectorAll("[data-i18n]").forEach((element) => {
         const key = element.dataset.i18n;
-        if (translations[selected][key]) element.textContent = translations[selected][key];
+        const translation = getTranslation(selected, key);
+        if (translation !== null) element.textContent = translation;
     });
     document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
         const key = element.dataset.i18nAriaLabel;
-        if (translations[selected][key]) element.setAttribute("aria-label", translations[selected][key]);
+        const translation = getTranslation(selected, key);
+        if (translation !== null) element.setAttribute("aria-label", translation);
+    });
+    document.querySelectorAll("[data-i18n-content]").forEach((element) => {
+        const key = element.dataset.i18nContent;
+        const translation = getTranslation(selected, key);
+        if (translation !== null) element.setAttribute("content", translation);
     });
     document.querySelectorAll("[data-language]").forEach((button) => {
         const isActive = button.dataset.language === selected;
         button.classList.toggle("active", isActive);
         button.setAttribute("aria-pressed", String(isActive));
     });
-    localStorage.setItem("curriculum-language", selected);
+    saveLanguage(selected);
 }
 
 document.querySelectorAll("[data-language]").forEach((button) => {
     button.addEventListener("click", () => setLanguage(button.dataset.language));
 });
 
-setLanguage(localStorage.getItem("curriculum-language") || "es");
+setLanguage(getSavedLanguage());
